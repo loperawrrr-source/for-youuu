@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cozy Hello</title>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="card">
+        <div class="header">
+            <div class="sticker">🌸</div>
+            <h1 class="title">Hello, World!</h1>
+            <p class="subtitle">This is my first time making this — rate it ❤️</p>
+        </div>
+
+        <section class="rating" aria-label="Rate this page">
+            <div class="hearts" id="hearts">
+                <button class="heart" data-value="1">♡</button>
+                <button class="heart" data-value="2">♡</button>
+                <button class="heart" data-value="3">♡</button>
+                <button class="heart" data-value="4">♡</button>
+                <button class="heart" data-value="5">♡</button>
+            </div>
+            <div id="rating-msg" class="rating-msg">Click a heart to rate!</div>
+        </section>
+
+        <section class="notes">
+            <h2 class="cute">Tiny Notes</h2>
+            <p>Enjoy pastel vibes, rounded corners, and bubbly animations.</p>
+        </section>
+
+        <footer class="footer">Made with <span class="love">💖</span> — try clicking a heart!</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
